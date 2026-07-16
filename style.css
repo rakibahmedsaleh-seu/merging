@@ -1,6 +1,6 @@
 /* Fancy page base styles */
 :root{
-	--bg1:#061228;
+	--bg1:#061227;
 	--bg2:#071733;
 	--accent:#7c3aed;
 	--accent2:#06b6d4;
@@ -68,4 +68,3 @@ p{opacity:0.9;max-width:60ch;margin:0 auto;font-size:1rem;line-height:1.5}
 @media (max-width:520px){
 	.container{padding:2rem}
 }
-
